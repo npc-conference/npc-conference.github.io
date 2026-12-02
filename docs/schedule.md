@@ -18,18 +18,18 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 | Fri, Dec 11 | 15:00–15:30 | Coffee Break |
 | Fri, Dec 11 | 15:30–17:30 | NPC 2026 Poster Session |
 | Fri, Dec 11 | 18:30–20:30 | NPC 2026 Welcome Dinner |
-| Sat, Dec 12 | 09:00–09:15 | General Chair Opening |
-| Sat, Dec 12 | 09:15–09:30 | PC Chair Opening |
-| Sat, Dec 12 | 09:30–10:15 | Keynote 1: Prof. Felix Wolf — Rewiring the Human Brain: On the Fabric of Associative Thinking (TU Darmstadt) |
+| Sat, Dec 12 | 09:00–09:15 | Opening Remarks by Academician Hong Mei (Host: Prof. Hai Jin) |
+| Sat, Dec 12 | 09:15–09:30 | PC Chair Opening (Prof. Dingwen Tao & Prof. Lin Gan) |
+| Sat, Dec 12 | 09:30–10:15 | Keynote 1: Prof. Felix Wolf — Rewiring the Human Brain: On the Fabric of Associative Thinking (TU Darmstadt); Host: Prof. Jidong Zhai |
 | Sat, Dec 12 | 10:15–10:45 | Coffee Break |
-| Sat, Dec 12 | 10:45–11:30 | Keynote 2: Prof. Xueyan Tang (NTU) |
+| Sat, Dec 12 | 10:45–11:30 | Keynote 2: Prof. Xueyan Tang — Learning-Augmented Resource Management in Computer Systems (NTU); Host: Prof. Jidong Zhai |
 | Sat, Dec 12 | 11:30–13:00 | Lunch |
 | Sat, Dec 12 | 13:00–14:30 | Technical Sessions [S1](#s1)–[S2](#s2)–[S3](#s3) (parallel) |
 | Sat, Dec 12 | 14:30–15:00 | Coffee Break |
 | Sat, Dec 12 | 15:00–16:30 | Technical Sessions [S4](#s4)–[S5](#s5)–[S6](#s6) (parallel) |
 | Sat, Dec 12 | 16:30–17:00 | Coffee Break |
 | Sat, Dec 12 | 17:00–18:30 | Technical Sessions [S7](#s7)–[S8](#s8)–[S9](#s9) (parallel) |
-| Sat, Dec 12 | 19:00–21:00 | NPC 2026 Conference Banquet & Best Paper Awards |
+| Sat, Dec 12 | 19:00–21:00 | NPC 2026 Conference Banquet & Awards Ceremony |
 | Sun, Dec 13 | 08:30–10:00 | Technical Sessions [S10](#s10)–[S11](#s11)–[S12](#s12) (parallel) |
 | Sun, Dec 13 | 10:00–10:30 | Coffee Break |
 | Sun, Dec 13 | 10:30–12:00 | Technical Sessions [S13](#s13)–[S14](#s14)–[S15](#s15) (parallel) |
@@ -55,18 +55,18 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 
 | Time | Event | Location |
 |---|---|---|
-| 09:00–09:15 | General Chair Opening | Main Hall |
-| 09:15–09:30 | PC Chair Opening | Main Hall |
-| 09:30–10:15 | **Keynote 1: Prof. Felix Wolf** — *Rewiring the Human Brain: On the Fabric of Associative Thinking* (TU Darmstadt) | Main Hall |
+| 09:00–09:15 | **Opening Remarks by Academician Hong Mei** — Host: Prof. Hai Jin | Main Hall |
+| 09:15–09:30 | **PC Chair Opening** — Prof. Dingwen Tao & Prof. Lin Gan | Main Hall |
+| 09:30–10:15 | **Keynote 1: Prof. Felix Wolf** — *Rewiring the Human Brain: On the Fabric of Associative Thinking* (TU Darmstadt); Host: Prof. Jidong Zhai | Main Hall |
 | 10:15–10:45 | Coffee Break | Foyer |
-| 10:45–11:30 | **Keynote 2: Prof. Xueyan Tang** — *Learning-Augmented Resource Management in Computer Systems* (NTU) | Main Hall |
+| 10:45–11:30 | **Keynote 2: Prof. Xueyan Tang** — *Learning-Augmented Resource Management in Computer Systems* (NTU); Host: Prof. Jidong Zhai | Main Hall |
 | 11:30–13:00 | Lunch | — |
 | 13:00–14:30 | Technical Sessions [S1](#s1)–[S2](#s2)–[S3](#s3) (parallel) | Rooms A, B & C |
 | 14:30–15:00 | Coffee Break | Foyer |
 | 15:00–16:30 | Technical Sessions [S4](#s4)–[S5](#s5)–[S6](#s6) (parallel) | Rooms A, B & C |
 | 16:30–17:00 | Coffee Break | Foyer |
 | 17:00–18:30 | Technical Sessions [S7](#s7)–[S8](#s8)–[S9](#s9) (parallel) | Rooms A, B & C |
-| 19:00–21:00 | **NPC 2026 Conference Banquet & Best Paper Awards** | Venue (TBD) |
+| 19:00–21:00 | **NPC 2026 Conference Banquet & Awards Ceremony** — Presentation of the Best Paper Award and other conference awards | Venue (TBD) |
 
 ### Sunday, December 13 — Technical Sessions & Post-conference Meetings
 
@@ -90,7 +90,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S1: LLM Training I: Parallelism and Scheduling
 
 **13:00–14:30 · Room A**  
-**Session Chair:** TBD
+**Session Chair:** Dingwen Tao
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -104,7 +104,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S2: Network Systems and Optimization
 
 **13:00–14:30 · Room B**  
-**Session Chair:** TBD
+**Session Chair:** Lin Gan
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -119,7 +119,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S3: Storage and Data Systems
 
 **13:00–14:30 · Room C**  
-**Session Chair:** TBD
+**Session Chair:** Feng Zhang
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -134,7 +134,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S4: KV Cache and LLM Serving
 
 **15:00–16:30 · Room A**  
-**Session Chair:** TBD
+**Session Chair:** Zheng Chen
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -149,7 +149,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S5: Federated Learning and Edge Computing
 
 **15:00–16:30 · Room B**  
-**Session Chair:** TBD
+**Session Chair:** Xiaofeng Hou
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -164,7 +164,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S6: GPU Computing and Optimization
 
 **15:00–16:30 · Room C**  
-**Session Chair:** TBD
+**Session Chair:** Zan Zong
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -179,7 +179,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S7: LLM Training II: Communication and Resilience
 
 **17:00–18:30 · Room A**  
-**Session Chair:** TBD
+**Session Chair:** Hairui Zhao
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -193,7 +193,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S8: Trusted Computing and Security
 
 **17:00–18:30 · Room B**  
-**Session Chair:** TBD
+**Session Chair:** Zhihao Qu
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -207,7 +207,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S9: High-Performance Computing Applications
 
 **17:00–18:30 · Room C**  
-**Session Chair:** TBD
+**Session Chair:** Xin You
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -224,7 +224,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S10: LLM Inference and AI Accelerators
 
 **08:30–10:00 · Room A**  
-**Session Chair:** TBD
+**Session Chair:** Jin Zhao
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -239,7 +239,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S11: LLM Agent Systems
 
 **08:30–10:00 · Room B**  
-**Session Chair:** TBD
+**Session Chair:** Fangxin Liu
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -253,7 +253,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S12: Computer Architecture and Emerging Computing
 
 **08:30–10:00 · Room C**  
-**Session Chair:** TBD
+**Session Chair:** Zhibo Xuan
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -268,7 +268,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S13: AI Inference Optimization
 
 **10:30–12:00 · Room A**  
-**Session Chair:** TBD
+**Session Chair:** Qingxiao Sun
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -283,7 +283,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S14: LLM for Code Optimization
 
 **10:30–12:00 · Room B**  
-**Session Chair:** TBD
+**Session Chair:** Yuyang Jin
 
 | Talk Time | Title | Authors |
 |---|---|---|
@@ -297,7 +297,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 #### S15: Cloud-Edge Systems and Intelligent Sensing
 
 **10:30–12:00 · Room C**  
-**Session Chair:** TBD
+**Session Chair:** Linyan Zhang
 
 | Talk Time | Title | Authors |
 |---|---|---|
