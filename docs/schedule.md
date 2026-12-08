@@ -94,7 +94,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 
 | Talk Time | Title | Authors |
 |---|---|---|
-|   13:00–13:15   |   OmniPipe: Adaptive Pipeline Parallelism Scheduling for Efficient Large Language Model Training   |   Zijian Wang, Qilun Fu, Jiapeng Lin, Jing Wang, Ningming Nie, Wenzheng Cai, Jue Wang, Yangang Wang   |
+|   13:00–13:15   |   OmniPipe: Adaptive Pipeline Parallelism Scheduling for Efficient Large Language Model Training   |   Zijian Wang, Qilun Fu, Jiapeng Lin, Qilin Liu, Jing Wang, Ningming Nie, Wenzheng Cai, Jue Wang, Yangang Wang   |
 |   13:18–13:33   |   ParallelPack: Shape-Aware Placement of Automatically Parallelized LLM Training Jobs in Shared GPU Clusters   |   Yuantao Wu, Wentao Fan, Gongming Zhao, Hongli Xu, Xiaohu Xu   |
 |   13:36–13:51   |   FALCON: Exploring Asynchronous Acceleration for Large Language Model Training on Heterogeneous GPU-CPU Systems   |   Haomin Li, Fangxin Liu, Zongwu Wang, Li Jiang, Haibing Guan   |
 |   13:54–14:09   |   Aurum: Cost-Efficient MoE Training in Heterogeneous GPU Cloud   |   Ying Ye, Zhi Zhou   |
@@ -184,7 +184,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 | Talk Time | Title | Authors |
 |---|---|---|
 |   17:00–17:15   |   FP4Quant: Efficient 4-Bit Communication Compression for Model-Parallel LLM Training   |   Man Liu, Xingchen Liu, Hairui Zhao, Guangming Tan, Dingwen Tao   |
-|   17:18–17:33   |   C²-TCCL: Computation–Communication Co-Optimized Path Selection for Heterogeneous GPU Clusters   |   Kun Zhao, Shangguang Wang, Zhiyong Qiu, Wei Liu, Yu Fang   |
+|   17:18–17:33   |   C²-TCCL: Computation–Communication Co-Optimized Path Selection for Heterogeneous Interconnects   |   Kun Zhao, Shangguang Wang, Zhiyong Qiu, Wei Liu, Yu Fang   |
 |   17:36–17:51   |   ORBIT: Predictive Scheduling of In-Network Aggregation Resources for Multi-Tenant Training   |   Yanrong Hu, Ziyu Liu, Fei Lei, Dezun Dong   |
 |   17:54–18:09   |   Hydra: Transparent Replacement of a Failed GPU with Heterogeneous Idle GPUs in Distributed Training   |   Liyang Zhao, Yuanhong Huang, Hairui Zhao, Guangming Tan, Dingwen Tao   |
 
@@ -197,7 +197,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 
 | Talk Time | Title | Authors |
 |---|---|---|
-|   17:00–17:15   |   TEE-Assisted Fingerprinting with State-Transition Auditing for Black-Box DNN Integrity Verification   |   Ke Xiao, Shilin Fu, Hengming Liu, Jiaxuan Li, Yunhua He, Chao Wang, Hongliang Zhu   |
+|   17:00–17:15   |   TEE-Assisted State-Transition Auditing for Control-Plane Integrity of Black-Box DNN Fingerprint Generation   |   Ke Xiao, Shilin Fu, Xu Wang, Hengming Liu, Jiaxuan Li, Xiaotian Liu, Hongliang Zhu   |
 |   17:18–17:33   |   CoPrune: Turning Compute Budgets into Deployable Models for TEE-GPU Collaborative Inference   |   Ke Xiao, Jiaxuan Li, Xu Wang, Hengming Liu, Shilin Fu, Yunhua He, Chao Wang   |
 |   17:36–17:51   |   TAISM: A Programming-Model Abstraction for Heterogeneous Trusted Execution Environments   |   Ke Xiao, Hengming Liu, Xu Wang, Jiaxuan Li, Shilin Fu, Yunhua He, Chao Wang   |
 |   17:54–18:09   |   MagBound: Relational Legality for Slot-Sanitization Masks in FHE Compilers for Packed CKKS   |   Hangcheng An, Yunchao Gu, Rui Wang   |
