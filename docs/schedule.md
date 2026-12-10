@@ -15,9 +15,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 |---|---|---|
 | Fri, Dec 11 | 09:00–12:00 | Conference Registration |
 | Fri, Dec 11 | 13:30–15:00 | NPC 2026 Organizing Committee Meeting |
-| Fri, Dec 11 | 15:00–15:30 | Coffee Break |
 | Fri, Dec 11 | 15:30–17:30 | NPC 2026 Poster Session |
-| Fri, Dec 11 | 18:30–20:30 | NPC 2026 Welcome Dinner |
 | Sat, Dec 12 | 09:00–09:15 | Opening Remarks by Academician Hong Mei (Host: Prof. Hai Jin) |
 | Sat, Dec 12 | 09:15–09:30 | PC Chair Opening (Prof. Dingwen Tao & Prof. Lin Gan) |
 | Sat, Dec 12 | 09:30–10:15 | Keynote 1: Prof. Felix Wolf — Rewiring the Human Brain: On the Fabric of Associative Thinking (TU Darmstadt); Host: Prof. Jidong Zhai |
