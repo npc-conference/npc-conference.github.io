@@ -59,20 +59,20 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 | 10:15–10:45 | Coffee Break | Foyer |
 | 10:45–11:30 | **Keynote 2: Prof. Xueyan Tang** — *Learning-Augmented Resource Management in Computer Systems* (NTU); Host: Prof. Jidong Zhai | Main Hall (Graha Sawangan 1) |
 | 11:30–13:00 | Lunch | — |
-| 13:00–14:30 | Technical Sessions [S1](#s1)–[S2](#s2)–[S3](#s3) (parallel) | Rooms (Graha Sawangan 4, 5, \& 6)) |
+| 13:00–14:30 | Technical Sessions [S1](#s1)–[S2](#s2)–[S3](#s3) (parallel) | Rooms (Graha Sawangan 4, 5, & 6)) |
 | 14:30–15:00 | Coffee Break | Foyer |
-| 15:00–16:30 | Technical Sessions [S4](#s4)–[S5](#s5)–[S6](#s6) (parallel) | Rooms (Graha Sawangan 4, 5, \& 6)) |
+| 15:00–16:30 | Technical Sessions [S4](#s4)–[S5](#s5)–[S6](#s6) (parallel) | Rooms (Graha Sawangan 4, 5, & 6)) |
 | 16:30–17:00 | Coffee Break | Foyer |
-| 17:00–18:30 | Technical Sessions [S7](#s7)–[S8](#s8)–[S9](#s9) (parallel) | Rooms (Graha Sawangan 4, 5, \& 6)) |
+| 17:00–18:30 | Technical Sessions [S7](#s7)–[S8](#s8)–[S9](#s9) (parallel) | Rooms (Graha Sawangan 4, 5, & 6)) |
 | 19:00–21:00 | **NPC 2026 Conference Banquet & Awards Ceremony** — Presentation of the Best Paper Award and other conference awards | Venue (TBD) |
 
 ### Sunday, December 13 — Technical Sessions & Post-conference Meetings
 
 | Time | Event | Location |
 |---|---|---|
-| 08:30–10:00 | Technical Sessions [S10](#s10)–[S11](#s11)–[S12](#s12) (parallel) | Rooms (Graha Sawangan 4, 5, \& 6)) |
+| 08:30–10:00 | Technical Sessions [S10](#s10)–[S11](#s11)–[S12](#s12) (parallel) | Rooms (Graha Sawangan 4, 5, & 6)) |
 | 10:00–10:30 | Coffee Break | Foyer |
-| 10:30–12:00 | Technical Sessions [S13](#s13)–[S14](#s14)–[S15](#s15) (parallel) | Rooms (Graha Sawangan 4, 5, \& 6)) |
+| 10:30–12:00 | Technical Sessions [S13](#s13)–[S14](#s14)–[S15](#s15) (parallel) | Rooms (Graha Sawangan 4, 5, & 6)) |
 | 12:00–13:30 | Lunch | — |
 | 13:30–14:30 | **Conference Summary & Closing Session** | Main Hall (Graha Sawangan 1) (TBD) |
 | 14:30–16:00 | **NPC Steering Committee Meeting** — Future Development and Strategic Planning of the NPC Conference Series | Meeting Room (TBD) |
