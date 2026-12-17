@@ -7,7 +7,16 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 
 > NPC 2026 features two keynote talks, 15 technical sessions across three parallel tracks, a poster session, and committee meetings. Paper presentations run from the afternoon of December 12 through noon on December 13.
 
-## Program at a Glance
+## Old Program
+
+| Day | Highlights |
+|---|---|
+| **Thu, 10 Dec** — Registration | Attendee Registration & Check-in |
+| **Fri, 11 Dec** — Pre-Conference Day | Best Paper Selection · Organizing Committee Meeting · Poster Session |
+| **Sat, 12 Dec** — Main Conference Day 1 | Keynotes · Technical Sessions · Awards Banquet |
+| **Sun, 13 Dec** — Main Conference Day 2 | Keynotes · Technical Sessions |
+
+## New Program
 
 *Click any S1–S15 session link below to jump to its paper titles, authors, and presentation times.*
 

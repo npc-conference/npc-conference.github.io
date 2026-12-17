@@ -18,6 +18,8 @@ The 22nd Annual IFIP International Conference on Network and Parallel Computing 
 
 **[Announcement]** In response to the strong interest from the research community, NPC 2026 has opened a second round of paper submissions. To safeguard the quality of the review process and to give authors sufficient time to prepare their manuscripts, the Organizing Committee has decided to reschedule the conference.
 
+<strong style="color:#F44336">Old dates: December 10–13, 2026</strong>
+
 <strong style="color:#4CAF50">New dates: December 11–13, 2026</strong>
 
 <strong style="color:#4CAF50">Location: Bali, Indonesia — UNCHANGED</strong>
