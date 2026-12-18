@@ -26,9 +26,9 @@ Once your account is created, you will see the page below. Log in to the system.
 
 Fill in the required information. Please note:
 
-- Each accepted paper requires one **Author Registration**. Other authors of the same paper may choose a **Non-Author Registration** or a **Student Registration**.
-- For each **Author Registration**, enter the corresponding **Paper Number**.
-- A **Student Registration** cannot replace an **Author Registration**.
+- Each accepted paper requires one **Author Registration (700 dollars)**. Other authors of the same paper may choose a **Non-Author Registration (500 dollars)** or a **Student Registration (350 dollars)**.
+- For each **Author Registration (700 dollars)**, enter the corresponding **Paper Number**.
+- A **Student Registratio (350 dollars)** cannot replace an **Author Registration (700 dollars)**.
 
 ![Page4](assets/imgs/4.png "Fill in your registration details.")
 
